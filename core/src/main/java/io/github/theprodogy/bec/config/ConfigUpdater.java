@@ -41,7 +41,7 @@ public final class ConfigUpdater {
             if (old == null) {
                 LegacyConfig.migrate(user);
             } else {
-                LegacyConfig.replaceSilentClose(user, old);
+                LegacyConfig.replaceOldClose(user, old);
             }
         }
         List<String> template = template(plugin, name);

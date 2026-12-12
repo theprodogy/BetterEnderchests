@@ -69,7 +69,7 @@ metrics: true
 # "<sound key> <volume> <pitch>", empty = no sound
 sounds:
   open: "block.ender_chest.open 0.6 1.0"
-  close: "block.barrel.close 0.6 1.0"
+  close: "block.ender_chest.close 0.6 1.0"
   page: "item.book.page_turn 0.6 1.0"
   # Missing permission or not invited
   deny: "entity.villager.no 0.7 1.0"
