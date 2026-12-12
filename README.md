@@ -6,7 +6,7 @@ A virtual Ender Chest plugin for Paper, Folia and Spigot: bigger chests per rank
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.4%20--%2026.4-brightgreen)](#compatibility)
 [![Platform](https://img.shields.io/badge/platform-Paper%20%7C%20Folia%20%7C%20Spigot-blue)](#compatibility)
 [![Java](https://img.shields.io/badge/Java-21%2B-orange)](#compatibility)
-[![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-lightgrey)](#license)
+[![License](https://img.shields.io/badge/license-GPL--3.0-blue)](#license)
 [![bStats Servers](https://img.shields.io/bstats/servers/36016)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
 [![bStats Players](https://img.shields.io/bstats/players/36016)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
 
@@ -216,6 +216,6 @@ Made by revsies. Uses [bStats](https://bstats.org) for metrics and [Adventure Mi
 
 ## License
 
-Copyright theprodogy. All rights reserved, see [LICENSE](LICENSE).
+Licensed under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, but forks and modified versions you distribute have to stay open source under the same license.
 
 3.0 is a ground-up rewrite. It shares no code with the plugin that 2.x was reconstructed from.

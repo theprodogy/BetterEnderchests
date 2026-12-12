@@ -52,4 +52,4 @@ Every pull request has to meet these, or the build fails or the review will ask 
 
 ## License
 
-By contributing, you agree that your contributions are covered by the [LICENSE](LICENSE) of this project and that theprodogy may distribute them as part of BetterEnderchests.
+By contributing, you agree that your contributions are licensed under the [GNU General Public License v3.0](LICENSE).
