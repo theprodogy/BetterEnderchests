@@ -33,6 +33,7 @@ Full rewrite. No code is shared with 2.x.
 ### Added
 
 - bStats metrics.
+- Licensed under GPL-3.0.
 
 [Unreleased]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.0...HEAD
 [3.0.0]: https://github.com/theprodogy/BetterEnderchests/compare/v2.4.0...v3.0.0
