@@ -1,6 +1,18 @@
-## 3.0.0
+# Changelog
+
+All notable changes to this project are documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [3.0.0] - 2026-12-12
 
 Full rewrite. No code is shared with 2.x.
+
+**Upgrading:** replace the jar and restart. 2.x chests, sizes and invites are imported on first start and the old files move to `legacy/`. Update your permissions to the new `bec.*` nodes.
+
+### Changed
 
 - Two jars: `BetterEnderchests-Paper.jar` (Paper, Folia, Paper forks) and `BetterEnderchests-Spigot.jar` (Spigot).
 - Supports 1.21.4 to 26.4.
@@ -13,7 +25,14 @@ Full rewrite. No code is shared with 2.x.
 - A chest that fails to load is locked and never overwritten.
 - Permissions moved from `ec.*` to `bec.*`. Rows now use `bec.rows.3` to `bec.rows.6`.
 - Admin commands moved under `/ec admin`.
-- Removed: search, repair, clear, export, the backup GUI and the VariableEnderChests/QuickEC importers.
+
+### Removed
+
+- Search, repair, clear, export, the backup GUI and the VariableEnderChests/QuickEC importers.
+
+### Added
+
 - bStats metrics.
 
-**Upgrading:** replace the jar and restart. 2.x chests, sizes and invites are imported on first start and the old files move to `legacy/`. Update your permissions to the new `bec.*` nodes.
+[Unreleased]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.0...HEAD
+[3.0.0]: https://github.com/theprodogy/BetterEnderchests/compare/v2.4.0...v3.0.0
