@@ -1,8 +1,10 @@
 .gradle/
 build/
+*/build/
 out/
 *.iml
 .idea/
 *.zip
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
+run/
