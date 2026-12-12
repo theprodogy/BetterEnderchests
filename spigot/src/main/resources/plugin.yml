@@ -1,0 +1,87 @@
+name: BetterEnderchests
+version: '${version}'
+main: io.github.theprodogy.bec.spigot.SpigotPlugin
+api-version: '1.21.4'
+author: theprodogy
+website: https://github.com/theprodogy/BetterEnderchests
+description: Bigger ender chests with pages, sharing, team chests and backups.
+commands:
+  ec:
+    description: Open your ender chest
+    aliases: [enderchest]
+  ecsee:
+    description: Look into another player's ender chest
+    aliases: [enderchestsee]
+    permission: bec.see
+  teamec:
+    description: Open your team's ender chest
+    aliases: [teamenderchest, tec]
+permissions:
+  bec.use:
+    description: Open your own ender chest with /ec or an ender chest block
+    default: true
+  bec.share:
+    description: Invite players and open chests shared with you
+    default: true
+  bec.team:
+    description: Open your scoreboard team's chest with /teamec
+    default: true
+  bec.see:
+    description: Look into any player's ender chest with /ecsee
+    default: op
+  bec.see.edit:
+    description: Take and put items with /ecsee
+    default: op
+    children:
+      bec.see: true
+  bec.admin:
+    description: Reload, size overrides, backups and restores
+    default: op
+  bec.bypass:
+    description: No open cooldown
+    default: op
+  bec.vanilla:
+    description: Keep the vanilla ender chest on ender chest blocks and skip the vanilla import
+    default: false
+  bec.rows.3:
+    description: 3 rows
+    default: false
+  bec.rows.4:
+    description: 4 rows
+    default: false
+  bec.rows.5:
+    description: 5 rows
+    default: false
+  bec.rows.6:
+    description: 6 rows
+    default: false
+  bec.pages.1:
+    description: 1 pages
+    default: false
+  bec.pages.2:
+    description: 2 pages
+    default: false
+  bec.pages.3:
+    description: 3 pages
+    default: false
+  bec.pages.4:
+    description: 4 pages
+    default: false
+  bec.pages.5:
+    description: 5 pages
+    default: false
+  bec.pages.6:
+    description: 6 pages
+    default: false
+  bec.pages.7:
+    description: 7 pages
+    default: false
+  bec.pages.8:
+    description: 8 pages
+    default: false
+  bec.pages.9:
+    description: 9 pages
+    default: false
+  bec.pages.10:
+    description: 10 pages
+    default: false
