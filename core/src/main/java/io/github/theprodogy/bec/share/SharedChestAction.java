@@ -39,6 +39,7 @@ public final class SharedChestAction {
         long wait = core.cooldown().remaining(guest);
         if (wait > 0) {
             core.messages().send(guest, "cooldown", "seconds", String.format(Locale.ROOT, "%.1f", wait / 1000.0));
+            core.sounds().play(guest, "invalid");
             return;
         }
         UUID ownerId = owner.getUniqueId();

@@ -99,7 +99,7 @@ public final class GuestService {
                     } else if (removed) {
                         core.cache().closeViewer(ownerId.toString(), guestId);
                         core.messages().send(owner, "uninvite-done", "player", guestName);
-                        core.sounds().play(owner, "success");
+                        core.sounds().play(owner, "reset");
                     } else {
                         core.messages().send(owner, "uninvite-not-guest", "player", guestName);
                     }

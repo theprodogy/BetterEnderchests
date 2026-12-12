@@ -41,6 +41,9 @@ public final class ChestListener implements Listener {
         }
         if (event.getPlayer() instanceof Player player) {
             strip(player);
+            if (!core.opener().opening(player.getUniqueId())) {
+                core.sounds().play(player, "close");
+            }
         }
         core.cache().release(session, event.getPlayer().getUniqueId());
     }

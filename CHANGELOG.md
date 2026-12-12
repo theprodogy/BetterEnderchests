@@ -6,6 +6,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [3.0.2] - 2026-12-12
+
+### Changed
+
+- Closing a chest now plays a sound. Configs with the old empty `close` get it on update, changed sounds are kept.
+- Cooldowns, blacklisted items and busy chests use the new `invalid` sound. `deny` is only for missing access.
+- Removing a guest uses the new `reset` sound.
+
+### Fixed
+
+- The `close` sound in `config.yml` was never played.
+- Switching pages played the page and the open sound at once.
+- `/teamec` and shared chests were silent on cooldown.
+
 ## [3.0.1] - 2026-12-12
 
 ### Added
@@ -41,6 +55,7 @@ Full rewrite. No code is shared with 2.x.
 - bStats metrics.
 - Licensed under GPL-3.0.
 
-[Unreleased]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.1...HEAD
+[Unreleased]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.2...HEAD
+[3.0.2]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.1...v3.0.2
 [3.0.1]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/theprodogy/BetterEnderchests/compare/v2.4.0...v3.0.0

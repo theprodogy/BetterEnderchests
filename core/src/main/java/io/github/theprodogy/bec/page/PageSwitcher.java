@@ -24,10 +24,9 @@ public final class PageSwitcher {
         if (target < 1 || target > last) {
             return;
         }
-        core.sounds().play(player, "page");
         core.platform().tasks().run(player, () -> {
             if (player.isOnline()) {
-                core.opener().open(player, session.key().withPage(target), session.layout(), mode);
+                core.opener().openPage(player, session.key().withPage(target), session.layout(), mode);
             }
         });
     }

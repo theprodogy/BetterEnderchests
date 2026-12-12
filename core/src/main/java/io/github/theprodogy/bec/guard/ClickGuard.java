@@ -57,7 +57,7 @@ public final class ClickGuard implements Listener {
         if (core.blacklist().blocked(incoming(event, player, inTop))) {
             event.setCancelled(true);
             core.messages().send(player, "blacklisted");
-            core.sounds().play(player, "deny");
+            core.sounds().play(player, "invalid");
         }
     }
 
@@ -90,7 +90,7 @@ public final class ClickGuard implements Listener {
         if (core.blacklist().blocked(event.getOldCursor())) {
             event.setCancelled(true);
             core.messages().send(player, "blacklisted");
-            core.sounds().play(player, "deny");
+            core.sounds().play(player, "invalid");
         }
     }
 

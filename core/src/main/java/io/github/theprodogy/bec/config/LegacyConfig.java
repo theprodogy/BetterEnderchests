@@ -1,6 +1,7 @@
 package io.github.theprodogy.bec.config;
 
 import java.util.Map;
+import java.util.Set;
 import org.bukkit.configuration.file.YamlConfiguration;
 
 final class LegacyConfig {
@@ -12,6 +13,8 @@ final class LegacyConfig {
             "backups.auto-time", "backups.time",
             "backups.max-backups", "backups.keep",
             "backups.safety-backup-before-restore", "backups.safety-backup");
+
+    private static final Set<String> SILENT_CLOSE_VERSIONS = Set.of("3.0.0", "3.0.1");
 
     private LegacyConfig() {
     }
@@ -37,6 +40,12 @@ final class LegacyConfig {
             user.set("storage-type", "sqlite");
         }
         user.set("sounds", null);
+    }
+
+    static void replaceSilentClose(YamlConfiguration user, String version) {
+        if (SILENT_CLOSE_VERSIONS.contains(version) && "".equals(user.getString("sounds.close"))) {
+            user.set("sounds.close", null);
+        }
     }
 
     private static void move(YamlConfiguration user, String from, String to) {

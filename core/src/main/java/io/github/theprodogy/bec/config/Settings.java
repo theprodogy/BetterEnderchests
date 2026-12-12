@@ -24,7 +24,8 @@ public record Settings(String storageType, MysqlSettings mysql, int defaultRows,
 
     public static final int MAX_PAGES = 10;
     private static final Pattern TABLE = Pattern.compile("[A-Za-z0-9_]{1,48}");
-    private static final List<String> SOUND_KEYS = List.of("open", "close", "page", "deny", "notify", "success");
+    private static final List<String> SOUND_KEYS = List.of("open", "close", "page", "deny", "invalid", "reset", "notify",
+            "success");
 
     public boolean mysqlEnabled() {
         return storageType.equals("mysql");

@@ -29,12 +29,13 @@ public final class TeamChestAction {
         Team team = Bukkit.getScoreboardManager().getMainScoreboard().getEntryTeam(player.getName());
         if (team == null) {
             core.messages().send(player, "team-none");
-            core.sounds().play(player, "deny");
+            core.sounds().play(player, "invalid");
             return;
         }
         long wait = core.cooldown().remaining(player);
         if (wait > 0) {
             core.messages().send(player, "cooldown", "seconds", String.format(java.util.Locale.ROOT, "%.1f", wait / 1000.0));
+            core.sounds().play(player, "invalid");
             return;
         }
         Layout layout = new Layout(core.settings().teamRows(), 1, false);

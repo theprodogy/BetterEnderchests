@@ -69,8 +69,13 @@ metrics: true
 # "<sound key> <volume> <pitch>", empty = no sound
 sounds:
   open: "block.ender_chest.open 0.6 1.0"
-  close: ""
+  close: "block.barrel.close 0.6 1.0"
   page: "item.book.page_turn 0.6 1.0"
+  # Missing permission or not invited
   deny: "entity.villager.no 0.7 1.0"
+  # Cooldown, blacklisted item, chest in use
+  invalid: "block.note_block.bass 0.7 1.0"
+  # Guest removed
+  reset: "block.grindstone.use 0.7 1.1"
   notify: "block.note_block.pling 0.8 1.2"
   success: "entity.experience_orb.pickup 0.7 1.0"

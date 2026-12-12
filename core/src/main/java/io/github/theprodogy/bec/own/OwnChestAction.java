@@ -25,7 +25,7 @@ public final class OwnChestAction {
         long wait = core.cooldown().remaining(player);
         if (wait > 0) {
             core.messages().send(player, "cooldown", "seconds", String.format(java.util.Locale.ROOT, "%.1f", wait / 1000.0));
-            core.sounds().play(player, "deny");
+            core.sounds().play(player, "invalid");
             return;
         }
         UUID id = player.getUniqueId();

@@ -37,8 +37,12 @@ public final class ConfigUpdater {
         if (version.equals(old)) {
             return;
         }
-        if (old == null && name.equals("config.yml")) {
-            LegacyConfig.migrate(user);
+        if (name.equals("config.yml")) {
+            if (old == null) {
+                LegacyConfig.migrate(user);
+            } else {
+                LegacyConfig.replaceSilentClose(user, old);
+            }
         }
         List<String> template = template(plugin, name);
         Set<String> templateKeys = new HashSet<>();
