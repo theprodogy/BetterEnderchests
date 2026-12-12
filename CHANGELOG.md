@@ -6,6 +6,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [3.0.1] - 2026-12-12
+
+### Added
+
+- `metrics` in `config.yml` turns bStats off for this plugin only. `/ec admin reload` applies it.
+
 ## [3.0.0] - 2026-12-12
 
 Full rewrite. No code is shared with 2.x.
@@ -35,5 +41,6 @@ Full rewrite. No code is shared with 2.x.
 - bStats metrics.
 - Licensed under GPL-3.0.
 
-[Unreleased]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.0...HEAD
+[Unreleased]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.1...HEAD
+[3.0.1]: https://github.com/theprodogy/BetterEnderchests/compare/v3.0.0...v3.0.1
 [3.0.0]: https://github.com/theprodogy/BetterEnderchests/compare/v2.4.0...v3.0.0

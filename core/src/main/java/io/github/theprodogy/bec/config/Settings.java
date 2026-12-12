@@ -20,7 +20,7 @@ public record Settings(String storageType, MysqlSettings mysql, int defaultRows,
                        boolean blacklistEnabled, Set<Material> blacklist, boolean autoBackup,
                        LocalTime backupTime, int backupKeep, boolean safetyBackup, String webhookUrl,
                        boolean vanillaImport, String legacyTable, Map<String, SoundSpec> sounds,
-                       List<String> warnings) {
+                       boolean metrics, List<String> warnings) {
 
     public static final int MAX_PAGES = 10;
     private static final Pattern TABLE = Pattern.compile("[A-Za-z0-9_]{1,48}");
@@ -110,7 +110,7 @@ public record Settings(String storageType, MysqlSettings mysql, int defaultRows,
                 Set.copyOf(blacklist), c.getBoolean("backups.auto", true), time,
                 range(c, "backups.keep", 15, 1, 1000, warn), c.getBoolean("backups.safety-backup", true),
                 c.getString("backups.webhook-url", ""), c.getBoolean("import.vanilla", true), legacyTable,
-                Map.copyOf(sounds), List.copyOf(warn));
+                Map.copyOf(sounds), c.getBoolean("metrics", true), List.copyOf(warn));
     }
 
     private static int range(FileConfiguration c, String path, int def, int min, int max, List<String> warn) {

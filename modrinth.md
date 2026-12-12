@@ -98,7 +98,7 @@ Players can share their chest with friends or use a team chest, and admins can l
 
 ## 📊 Metrics
 
-BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org/plugin/bukkit/BetterEnderchests/36016): a random server ID, player count, Minecraft, Java and OS version, plugin version, which jar you run, and whether SQLite or MySQL, pages, sharing, team chests and auto backups are on. No player names, UUIDs, IP addresses or chest contents are sent. Turn it off for every plugin with `enabled: false` in `plugins/bStats/config.yml`.
+BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org/plugin/bukkit/BetterEnderchests/36016): a random server ID, player count, Minecraft, Java and OS version, plugin version, which jar you run, and whether SQLite or MySQL, pages, sharing, team chests and auto backups are on. No player names, UUIDs, IP addresses or chest contents are sent. Turn it off for this plugin with `metrics: false` in its `config.yml`, or for every plugin with `enabled: false` in `plugins/bStats/config.yml`.
 
 The optional Discord webhook only sends backup failure alerts, to a URL you set yourself.
 

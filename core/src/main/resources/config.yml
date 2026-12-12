@@ -63,6 +63,9 @@ import:
   # Table of BetterEnderchests 2.x in the same MySQL database, imported once on first start
   legacy-mysql-table: "enderchest_data"
 
+# Anonymous usage stats for this plugin on bstats.org. plugins/bStats/config.yml turns it off for every plugin
+metrics: true
+
 # "<sound key> <volume> <pitch>", empty = no sound
 sounds:
   open: "block.ender_chest.open 0.6 1.0"

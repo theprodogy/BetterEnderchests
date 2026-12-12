@@ -186,13 +186,14 @@ Players without a rows or pages permission get `default-rows` and `pages.default
 | `blacklist` | Items that can't be stored. |
 | `backups` | Daily time, how many to keep, safety backups, webhook. |
 | `import` | Vanilla import and the old 2.x MySQL table. |
+| `metrics` | bStats usage stats on or off. |
 | `sounds` | Sound keys with volume and pitch. |
 
 `messages.yml` holds every message and title in MiniMessage.
 
 ## Metrics
 
-BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org): server count, Minecraft and Java versions, which jar (Paper, Folia or Spigot), and whether storage is SQLite or MySQL and pages, sharing, team chests and auto backups are on. Server owners can turn this off for every plugin in `plugins/bStats/config.yml`.
+BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org): server count, Minecraft and Java versions, which jar (Paper, Folia or Spigot), and whether storage is SQLite or MySQL and pages, sharing, team chests and auto backups are on. Turn it off for BetterEnderchests only with `metrics: false` in its `config.yml`, or for every plugin in `plugins/bStats/config.yml`.
 
 Live numbers are on the [bStats page](https://bstats.org/plugin/bukkit/BetterEnderchests/36016).
 

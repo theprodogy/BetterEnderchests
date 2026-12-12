@@ -142,7 +142,7 @@ public final class BecCore {
         if (platform.tasks().folia() && settings.teamEnabled()) {
             log().info("Team chests are off on Folia (scoreboards are not available there)");
         }
-        metrics = MetricsSetup.start(this);
+        applyMetrics();
         enabled = true;
         return true;
     }
@@ -171,11 +171,21 @@ public final class BecCore {
             if (!storage.equals(settings.storageType())) {
                 log().warning("storage-type changed, restart the server to switch storage");
             }
+            applyMetrics();
             settings.warnings().forEach(w -> log().warning("config.yml: " + w));
             return settings.warnings();
         } catch (Exception e) {
             log().log(Level.SEVERE, "Reload failed, keeping the old settings", e);
             return null;
+        }
+    }
+
+    private void applyMetrics() {
+        if (settings.metrics() && metrics == null) {
+            metrics = MetricsSetup.start(this);
+        } else if (!settings.metrics() && metrics != null) {
+            metrics.shutdown();
+            metrics = null;
         }
     }
 
@@ -186,6 +196,7 @@ public final class BecCore {
         enabled = false;
         if (metrics != null) {
             metrics.shutdown();
+            metrics = null;
         }
         platform.tasks().cancelAll();
         List<PageData> pending = cache.shutdown();
