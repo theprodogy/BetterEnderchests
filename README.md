@@ -193,7 +193,7 @@ Players without a rows or pages permission get `default-rows` and `pages.default
 
 ## Metrics
 
-BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org): server count, Minecraft and Java versions, which jar (Paper, Folia or Spigot), and whether storage is SQLite or MySQL and pages, sharing, team chests and auto backups are on. Turn it off for BetterEnderchests only with `metrics: false` in its `config.yml`, or for every plugin in `plugins/bStats/config.yml`.
+BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org): server and player count, server country, Minecraft, Java and OS version, plugin version, which jar (Paper, Folia or Spigot), and whether storage is SQLite or MySQL and pages, sharing, team chests and auto backups are on. Turn it off for BetterEnderchests only with `metrics: false` in its `config.yml`, or for every plugin in `plugins/bStats/config.yml`.
 
 Live numbers are on the [bStats page](https://bstats.org/plugin/bukkit/BetterEnderchests/36016).
 
