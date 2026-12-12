@@ -10,6 +10,14 @@ A virtual Ender Chest plugin for Paper, Folia and Spigot: bigger chests per rank
 [![bStats Servers](https://img.shields.io/bstats/servers/36016)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
 [![bStats Players](https://img.shields.io/bstats/players/36016)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
 
+## Description
+
+The vanilla Ender Chest is 27 slots, you have to find a block to open it, and on a network every server has its own. BetterEnderchests turns it into a virtual chest you open with `/ec` and grow with ranks: more rows, more pages, all in one shared inventory per player.
+
+It is built for survival and SMP servers that sell or reward storage, and for networks that want one chest per player on every server. Items are never deleted when a player loses a rank, every chest is saved within half a second of a change, and a failed load locks the chest instead of overwriting it. Daily backups let you roll back one player or the whole server.
+
+Players can share their chest with friends or use a team chest, and admins can look into any chest with `/ecsee`.
+
 ## Quick start
 
 1. Download the jar for your server from the [latest release](https://github.com/theprodogy/BetterEnderchests/releases/latest): `BetterEnderchests-Paper.jar` for Paper, Folia and Paper forks, `BetterEnderchests-Spigot.jar` for Spigot.
@@ -18,6 +26,8 @@ A virtual Ender Chest plugin for Paper, Folia and Spigot: bigger chests per rank
 
 ## Contents
 
+- [Description](#description)
+- [Quick start](#quick-start)
 - [Features](#features)
 - [Compatibility](#compatibility)
 - [Installation](#installation)

@@ -7,6 +7,16 @@
 
 ---
 
+## 📖 Description
+
+The vanilla Ender Chest is 27 slots, you have to find a block to open it, and on a network every server has its own. BetterEnderchests turns it into a virtual chest you open with `/ec` and grow with ranks: more rows, more pages, all in one shared inventory per player.
+
+It is built for survival and SMP servers that sell or reward storage, and for networks that want one chest per player on every server. Items are never deleted when a player loses a rank, every chest is saved within half a second of a change, and a failed load locks the chest instead of overwriting it. Daily backups let you roll back one player or the whole server.
+
+Players can share their chest with friends or use a team chest, and admins can look into any chest with `/ecsee`.
+
+---
+
 ## ✨ Features
 
 - **Open anywhere** with `/ec`, or click a normal Ender Chest block
@@ -39,6 +49,18 @@
 3. Edit `plugins/BetterEnderchests/config.yml` and `messages.yml`, then run `/ec admin reload`
 
 **Upgrading from 2.x?** Replace the jar. Your chests, sizes and invites are imported on first start. Permissions changed to `bec.*`.
+
+**Using MySQL?** Set `storage-type: mysql`, fill in the `mysql` section and give every server its own `server-id` (or leave it empty to generate one). All servers on the database then share one chest per player.
+
+---
+
+## 🎮 Usage
+
+**Give a rank a bigger chest:** grant `bec.rows.6` and `bec.pages.3` to the group in LuckPerms, or set one player with `/ec admin setrows Steve 6` and `/ec admin setpages Steve 3`.
+
+**Share your chest:** `/ec invite Steve`. Steve opens it with `/ec <your name>`, even while you're offline. `/ec uninvite Steve` takes it back.
+
+**Restore a chest:** `/ec admin backups` lists the backups, then `/ec admin restore <backup> Steve confirm` restores one player. A safety backup is made first.
 
 ---
 
@@ -76,6 +98,32 @@
 
 ## 📊 Metrics
 
-BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org): server count, Minecraft and Java versions, which jar, and which main features are on. Turn it off for every plugin in `plugins/bStats/config.yml`.
+BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org/plugin/bukkit/BetterEnderchests/36016): a random server ID, player count, Minecraft, Java and OS version, plugin version, which jar you run, and whether SQLite or MySQL, pages, sharing, team chests and auto backups are on. No player names, UUIDs, IP addresses or chest contents are sent. Turn it off for every plugin with `enabled: false` in `plugins/bStats/config.yml`.
+
+The optional Discord webhook only sends backup failure alerts, to a URL you set yourself.
 
 [![bStats chart](https://bstats.org/signatures/bukkit/BetterEnderchests.svg)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
+
+---
+
+## 🛠️ Building
+
+Needs JDK 25. Clone [the repository](https://github.com/theprodogy/BetterEnderchests) and run `./gradlew build`. The jars land in `paper/build/libs` and `spigot/build/libs`.
+
+---
+
+## 🤝 Contributing and support
+
+Found a bug or have an idea? Open an [issue](https://github.com/theprodogy/BetterEnderchests/issues). Pull requests are welcome, read the [contributing guide](https://github.com/theprodogy/BetterEnderchests/blob/main/CONTRIBUTING.md) first. Security problems go through [private reporting](https://github.com/theprodogy/BetterEnderchests/security).
+
+---
+
+## 🙏 Credits
+
+Made by revsies. Uses [bStats](https://bstats.org) and [Adventure MiniMessage](https://docs.advntr.dev/minimessage/).
+
+---
+
+## 📄 License
+
+[GPL-3.0](https://github.com/theprodogy/BetterEnderchests/blob/main/LICENSE). You can use, change and share it, but modified versions you distribute have to stay open source under the same license.
