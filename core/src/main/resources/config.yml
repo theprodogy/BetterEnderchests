@@ -1,0 +1,73 @@
+config_version: ${version}
+
+# sqlite (one file, single server) or mysql (one chest per player shared by every server on the database)
+storage-type: sqlite
+
+mysql:
+  host: "127.0.0.1"
+  port: 3306
+  database: "minecraft"
+  username: "root"
+  password: ""
+  use-ssl: false
+  table-prefix: "bec_"
+  # Must be different on every server. Leave empty to generate one (stored in server-id.txt)
+  server-id: ""
+
+# Rows for players without a bec.rows.<3-6> permission or an admin override (3-6)
+default-rows: 3
+
+pages:
+  # Shows prev/next arrows in the bottom row of the chest. Off = everyone has page 1 only
+  enabled: true
+  # Pages for players without a bec.pages.<n> permission or an admin override
+  default: 1
+  # Highest page anyone can have (1-10)
+  max: 5
+
+# Time between opening ender chests (500ms, 1s, 2m). Page switches are not limited
+open-cooldown: 1s
+
+# Clicking an ender chest block opens BetterEnderchests (players with bec.vanilla keep the vanilla chest)
+redirect-ender-chest-blocks: true
+
+sharing:
+  enabled: true
+  max-guests: 3
+
+# /teamec, one chest per scoreboard team (not available on Folia)
+team-chest:
+  enabled: true
+  rows: 3
+
+blacklist:
+  enabled: false
+  items:
+    - BEDROCK
+    - COMMAND_BLOCK
+    - BARRIER
+
+backups:
+  # Daily backup at the time below (server time, HH:mm)
+  auto: true
+  time: "04:00"
+  keep: 15
+  # Backup right before every restore
+  safety-backup: true
+  # Discord webhook that gets a message when a backup fails, empty = off
+  webhook-url: ""
+
+import:
+  # Moves each player's vanilla ender chest into page 1 the first time they open their chest
+  vanilla: true
+  # Table of BetterEnderchests 2.x in the same MySQL database, imported once on first start
+  legacy-mysql-table: "enderchest_data"
+
+# "<sound key> <volume> <pitch>", empty = no sound
+sounds:
+  open: "block.ender_chest.open 0.6 1.0"
+  close: ""
+  page: "item.book.page_turn 0.6 1.0"
+  deny: "entity.villager.no 0.7 1.0"
+  notify: "block.note_block.pling 0.8 1.2"
+  success: "entity.experience_orb.pickup 0.7 1.0"
