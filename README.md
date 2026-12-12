@@ -7,6 +7,8 @@ A virtual Ender Chest plugin for Paper, Folia and Spigot: bigger chests per rank
 [![Platform](https://img.shields.io/badge/platform-Paper%20%7C%20Folia%20%7C%20Spigot-blue)](#compatibility)
 [![Java](https://img.shields.io/badge/Java-21%2B-orange)](#compatibility)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-lightgrey)](#license)
+[![bStats Servers](https://img.shields.io/bstats/servers/36016)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
+[![bStats Players](https://img.shields.io/bstats/players/36016)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
 
 ## Quick start
 
@@ -23,8 +25,10 @@ A virtual Ender Chest plugin for Paper, Folia and Spigot: bigger chests per rank
 - [Commands](#commands)
 - [Permissions](#permissions)
 - [Configuration](#configuration)
+- [Metrics](#metrics)
 - [Building from source](#building-from-source)
 - [Contributing](#contributing)
+- [Credits](#credits)
 - [License](#license)
 
 ## Features
@@ -56,8 +60,11 @@ On Folia, a chest can only be open for one player at a time and team chests are 
 ## Installation
 
 1. Check your server version with `/version`.
-2. Put the matching jar in `plugins/` and restart. Avoid `/reload`.
+2. Put the matching jar in `plugins/` and restart.
 3. Edit `plugins/BetterEnderchests/config.yml` and `messages.yml`, then run `/ec admin reload`.
+
+> [!IMPORTANT]
+> Updating the jar needs a server restart. Don't use `/reload` or PlugMan, open chests would be left without a save.
 
 ### Upgrading from 2.x
 
@@ -173,6 +180,14 @@ Players without a rows or pages permission get `default-rows` and `pages.default
 
 `messages.yml` holds every message and title in MiniMessage.
 
+## Metrics
+
+BetterEnderchests sends anonymous usage stats to [bStats](https://bstats.org): server count, Minecraft and Java versions, which jar (Paper, Folia or Spigot), and whether storage is SQLite or MySQL and pages, sharing, team chests and auto backups are on. Server owners can turn this off for every plugin in `plugins/bStats/config.yml`.
+
+Live numbers are on the [bStats page](https://bstats.org/plugin/bukkit/BetterEnderchests/36016).
+
+[![bStats chart](https://bstats.org/signatures/bukkit/BetterEnderchests.svg)](https://bstats.org/plugin/bukkit/BetterEnderchests/36016)
+
 ## Building from source
 
 Requires JDK 25. The jars are Java 21 bytecode, so 1.21.x servers on Java 21 load them.
@@ -193,13 +208,14 @@ The code lives in three modules: `core` (everything shared, compiled against the
 
 ## Contributing
 
-Bug reports and pull requests are welcome.
+Bug reports and pull requests are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the code rules and [SUPPORT.md](SUPPORT.md) if you need help. Security problems go through [SECURITY.md](SECURITY.md).
 
-- **Bugs**: open an [issue](https://github.com/theprodogy/BetterEnderchests/issues) with your server software and version (`/version`), the plugin version, steps to reproduce and any console errors.
-- **Pull requests**: one change per PR, `./gradlew build` must pass with zero warnings. Update this README when commands, config or permissions change.
+## Credits
+
+Made by revsies. Uses [bStats](https://bstats.org) for metrics and [Adventure MiniMessage](https://docs.advntr.dev/minimessage/) for text.
 
 ## License
 
-Copyright theprodogy. All rights reserved.
+Copyright theprodogy. All rights reserved, see [LICENSE](LICENSE).
 
 3.0 is a ground-up rewrite. It shares no code with the plugin that 2.x was reconstructed from.

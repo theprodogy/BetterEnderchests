@@ -1,0 +1,1 @@
+Virtual Ender Chest plugin for Paper, Folia and Spigot 1.21.4 to 26.4. Bigger chests per rank, pages, sharing, team chests, item blacklist, backups, SQLite or cross-server MySQL, and import from vanilla.
